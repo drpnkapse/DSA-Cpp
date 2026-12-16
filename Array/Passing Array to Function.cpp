@@ -3,38 +3,38 @@
 #include<algorithm>
 using namespace std;
 
-// void printArray(int arr[],int size){
-//     for(int i=0; i<size; i++){
-//         cout << arr[i] << " , ";
-//     }
-//     cout << endl;
-// }
-// int main(){
-//     int arr[10]={10,1,2,23,54,68,54,54,29,68};
-//     int size= 5;
-//     printArray(arr,size);
-//     return 0;
-// }
+void printArray(int arr[],int size){
+    for(int i=0; i<size; i++){
+        cout << arr[i] << " , ";
+    }
+    cout << endl;
+}
+int main(){
+    int arr[10]={10,1,2,23,54,68,54,54,29,68};
+    int size= 5;
+    printArray(arr,size);
+    return 0;
+}
 
 // -------------------------------- Print Even and Odd In Array ------------------------------------------
 
-// void printEvenAndOdd(int arr[],int size){
-// for(int i=0; i<=size; i++){
-//     int number = arr[i];
-//         if(number % 2 == 0){
-//             cout << "Even";
-//         }else{
-//             cout << "Odd";
-//         }
-//     cout << endl;
-// }
-//     }
-// int main(){
-//     int arr[19]={11,12,13,14,15,16,17,18,19,20};
-//     int size = 10;
-//     printEvenAndOdd(arr, size);
-//     return 0;
-// }
+void printEvenAndOdd(int arr[],int size){
+for(int i=0; i<=size; i++){
+    int number = arr[i];
+        if(number % 2 == 0){
+            cout << "Even";
+        }else{
+            cout << "Odd";
+        }
+    cout << endl;
+}
+    }
+int main(){
+    int arr[19]={11,12,13,14,15,16,17,18,19,20};
+    int size = 10;
+    printEvenAndOdd(arr, size);
+    return 0;
+}
 
 // -------------------------------- Rotate an Array ------------------------------------------
 
